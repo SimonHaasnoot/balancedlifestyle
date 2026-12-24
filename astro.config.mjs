@@ -42,6 +42,10 @@ export default defineConfig({
         }),
     ],
     vite: {
+        build: {
+            // Vite 8 laat anders voorvoegsels weg die oudere iPhones nog nodig hebben.
+            cssTarget: ['chrome107', 'edge107', 'firefox104', 'safari16', 'ios16'],
+        },
         resolve: {
             dedupe: ['react', 'react-dom', '@mui/material', '@mui/system'],
         },
